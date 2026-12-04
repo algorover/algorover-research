@@ -16,7 +16,7 @@ Search published crypto trading strategies and prepare 90-day or 365-day histori
 
 Backtests run in the AlgoRover cloud. You can use the plugin without a local Runtime, Python, Docker, the main AlgoRover application, or an exchange account.
 
-[Research website](https://research.algorover.ai/?utm_source=github&utm_medium=referral&utm_campaign=algorover-research&utm_content=readme_en) · [Website](https://www.algorover.ai/?utm_source=github&utm_medium=referral&utm_campaign=algorover-research&utm_content=readme_en) · [AlgoRover Live](https://github.com/algorover/algorover-hub) · [Help](https://www.algorover.ai/en/help/?utm_source=github&utm_medium=referral&utm_campaign=algorover-research&utm_content=readme_en)
+[Research website](https://research.algorover.ai/app/strategies?utm_source=github&utm_medium=referral&utm_campaign=algorover-research&utm_content=readme_en) · [Website](https://www.algorover.ai/?utm_source=github&utm_medium=referral&utm_campaign=algorover-research&utm_content=readme_en) · [AlgoRover Live](https://github.com/algorover/algorover-hub) · [Help](https://www.algorover.ai/en/help/?utm_source=github&utm_medium=referral&utm_campaign=algorover-research&utm_content=readme_en)
 
 [Capabilities](#what-can-you-do) · [Quick start](#quick-start) · [Compatibility](#requirements-and-compatibility) · [Workflow](#example-workflow) · [Data and permissions](#accounts-data-and-permissions) · [FAQ](#frequently-asked-questions) · [License scope](#distribution-and-license-scope)
 

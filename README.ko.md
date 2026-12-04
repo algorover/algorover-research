@@ -16,7 +16,7 @@
 
 백테스트는 AlgoRover 클라우드에서 실행됩니다. 플러그인을 사용하기 위해 로컬 Runtime, Python, Docker 또는 AlgoRover 메인 앱을 설치하거나 거래소 계정을 연결할 필요가 없습니다.
 
-[Research 웹사이트](https://research.algorover.ai/?utm_source=github&utm_medium=referral&utm_campaign=algorover-research&utm_content=readme_ko) · [웹사이트](https://www.algorover.ai/?utm_source=github&utm_medium=referral&utm_campaign=algorover-research&utm_content=readme_ko) · [AlgoRover Live](https://github.com/algorover/algorover-hub) · [도움말](https://www.algorover.ai/en/help/?utm_source=github&utm_medium=referral&utm_campaign=algorover-research&utm_content=readme_ko)
+[Research 웹사이트](https://research.algorover.ai/app/strategies?utm_source=github&utm_medium=referral&utm_campaign=algorover-research&utm_content=readme_ko) · [웹사이트](https://www.algorover.ai/?utm_source=github&utm_medium=referral&utm_campaign=algorover-research&utm_content=readme_ko) · [AlgoRover Live](https://github.com/algorover/algorover-hub) · [도움말](https://www.algorover.ai/en/help/?utm_source=github&utm_medium=referral&utm_campaign=algorover-research&utm_content=readme_ko)
 
 [주요 기능](#주요-기능) · [빠른 시작](#빠른-시작) · [지원 범위](#사용-환경-및-지원-범위) · [사용 흐름](#사용-흐름) · [데이터와 권한](#계정-데이터-및-권한) · [자주 묻는 질문](#자주-묻는-질문) · [라이선스 범위](#배포-및-라이선스-범위)
 
