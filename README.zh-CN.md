@@ -16,7 +16,7 @@
 
 回测在 AlgoRover 云端运行。使用插件无需在本机安装 Runtime、Python、Docker 或 AlgoRover 主程序，也无需交易所账户。
 
-[Research 网站](https://research.algorover.ai/app/strategies?utm_source=github&utm_medium=referral&utm_campaign=algorover-research&utm_content=readme_zh_cn) · [官网](https://www.algorover.ai/?utm_source=github&utm_medium=referral&utm_campaign=algorover-research&utm_content=readme_zh_cn) · [AlgoRover Live](https://github.com/algorover/algorover-hub) · [帮助](https://www.algorover.ai/en/help/?utm_source=github&utm_medium=referral&utm_campaign=algorover-research&utm_content=readme_zh_cn)
+[Research 网页](https://research.algorover.ai/app/strategies?utm_source=github&utm_medium=referral&utm_campaign=algorover-research&utm_content=readme_zh_cn) · [官网](https://www.algorover.ai/?utm_source=github&utm_medium=referral&utm_campaign=algorover-research&utm_content=readme_zh_cn) · [AlgoRover Live](https://github.com/algorover/algorover-hub) · [帮助](https://www.algorover.ai/en/help/?utm_source=github&utm_medium=referral&utm_campaign=algorover-research&utm_content=readme_zh_cn)
 
 [功能](#可以做什么) · [快速开始](#快速开始) · [兼容范围](#环境要求与兼容范围) · [使用流程](#使用流程) · [数据与权限](#账号数据与权限) · [常见问题](#常见问题) · [许可范围](#分发与许可范围)
 
