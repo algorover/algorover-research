@@ -6,9 +6,9 @@
 
 # AlgoRover Research — Crypto Backtesting MCP Server
 
-[![Latest release](https://img.shields.io/github/v/release/algorover/algorover-research)](https://github.com/algorover/algorover-research/releases/latest)
+[English](README.md) | [简体中文](README.zh-CN.md) | [한국어](README.ko.md)
 
-[English](README.md) · [简体中文](README.zh-CN.md) · [한국어](README.ko.md)
+[![Latest release](https://img.shields.io/github/v/release/algorover/algorover-research)](https://github.com/algorover/algorover-research/releases/latest)
 
 **AlgoRover Research is a hosted MCP service for finding published crypto strategies and running historical backtests in Codex. Choose a strategy preset to get started without writing code or providing exchange API keys.**
 
@@ -16,7 +16,7 @@ Search published crypto trading strategies and prepare 90-day or 365-day histori
 
 Backtests run in the AlgoRover cloud. You can use the plugin without a local Runtime, Python, Docker, the main AlgoRover application, or an exchange account.
 
-[Research website](https://research.algorover.ai/) · [AlgoRover website](https://www.algorover.ai/) · [AlgoRover Live](https://github.com/algorover/algorover-hub) · [Help](https://www.algorover.ai/en/help/)
+[Research website](https://research.algorover.ai/?utm_source=github&utm_medium=referral&utm_campaign=algorover-research&utm_content=readme_en) · [Website](https://www.algorover.ai/?utm_source=github&utm_medium=referral&utm_campaign=algorover-research&utm_content=readme_en) · [AlgoRover Live](https://github.com/algorover/algorover-hub) · [Help](https://www.algorover.ai/en/help/?utm_source=github&utm_medium=referral&utm_campaign=algorover-research&utm_content=readme_en)
 
 [Capabilities](#what-can-you-do) · [Quick start](#quick-start) · [Compatibility](#requirements-and-compatibility) · [Workflow](#example-workflow) · [Data and permissions](#accounts-data-and-permissions) · [FAQ](#frequently-asked-questions) · [License scope](#distribution-and-license-scope)
 
@@ -146,7 +146,7 @@ Complete sign-in and authorization in your browser. Do not share passwords, acce
 
 ### Is AlgoRover Research free?
 
-AlgoRover Research is free to use: there is no paid product subscription and no trial expiry. Running personal backtests requires an AlgoRover account, and your AI tool or model provider may charge separately. Free access is subject to service limits; strategy package download limits are separate from backtest usage. See [pricing and service limits](https://www.algorover.ai/en/pricing/).
+AlgoRover Research is free to use: there is no paid product subscription and no trial expiry. Running personal backtests requires an AlgoRover account, and your AI tool or model provider may charge separately. Free access is subject to service limits; strategy package download limits are separate from backtest usage. See [pricing and service limits](https://www.algorover.ai/en/pricing/?utm_source=github&utm_medium=referral&utm_campaign=algorover-research&utm_content=readme_en).
 
 ### Which crypto exchanges and backtest periods are supported?
 
@@ -195,10 +195,10 @@ When contacting support, include the error message and request ID. Leave out pas
 
 This repository contains the Codex plugin, its configuration and skills, and the installation package. The hosted Research service and backtest engine run on AlgoRover’s infrastructure.
 
-Published strategy packages may carry their own licenses. Inspect the selected package's license before using, modifying, or redistributing it. Use of the hosted service is governed by the [Terms of service](https://www.algorover.ai/terms/), and data handling is described in the [Privacy policy](https://www.algorover.ai/privacy/).
+Published strategy packages may carry their own licenses. Inspect the selected package's license before using, modifying, or redistributing it. Use of the hosted service is governed by the [Terms of service](https://www.algorover.ai/terms/?utm_source=github&utm_medium=referral&utm_campaign=algorover-research&utm_content=readme_en), and data handling is described in the [Privacy policy](https://www.algorover.ai/privacy/?utm_source=github&utm_medium=referral&utm_campaign=algorover-research&utm_content=readme_en).
 
 ## Publisher and support
 
 Published by Rivendell Holdings Investment Limited.
 
-[Help and support](https://www.algorover.ai/en/help/) · [Report an issue](https://github.com/algorover/algorover-research/issues) · [Privacy policy](https://www.algorover.ai/privacy/) · [Terms of service](https://www.algorover.ai/terms/)
+[Help and support](https://www.algorover.ai/en/help/?utm_source=github&utm_medium=referral&utm_campaign=algorover-research&utm_content=readme_en) · [Report an issue](https://github.com/algorover/algorover-research/issues) · [Privacy policy](https://www.algorover.ai/privacy/?utm_source=github&utm_medium=referral&utm_campaign=algorover-research&utm_content=readme_en) · [Terms of service](https://www.algorover.ai/terms/?utm_source=github&utm_medium=referral&utm_campaign=algorover-research&utm_content=readme_en)

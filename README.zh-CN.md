@@ -6,9 +6,9 @@
 
 # AlgoRover Research — 加密货币量化回测 MCP 服务
 
-[![Latest release](https://img.shields.io/github/v/release/algorover/algorover-research)](https://github.com/algorover/algorover-research/releases/latest)
+[English](README.md) | [简体中文](README.zh-CN.md) | [한국어](README.ko.md)
 
-[English](README.md) · [简体中文](README.zh-CN.md) · [한국어](README.ko.md)
+[![Latest release](https://img.shields.io/github/v/release/algorover/algorover-research)](https://github.com/algorover/algorover-research/releases/latest)
 
 **AlgoRover Research 是用于搜索已发布的加密货币策略和运行历史回测的云端 MCP 服务。在 Codex 中选择策略预设即可开始，无需编写代码或提供交易所 API 密钥。**
 
@@ -16,7 +16,7 @@
 
 回测在 AlgoRover 云端运行。使用插件无需在本机安装 Runtime、Python、Docker 或 AlgoRover 主程序，也无需交易所账户。
 
-[Research 网站](https://research.algorover.ai/) · [AlgoRover 官网](https://www.algorover.ai/) · [AlgoRover Live](https://github.com/algorover/algorover-hub) · [帮助](https://www.algorover.ai/en/help/)
+[Research 网站](https://research.algorover.ai/?utm_source=github&utm_medium=referral&utm_campaign=algorover-research&utm_content=readme_zh_cn) · [官网](https://www.algorover.ai/?utm_source=github&utm_medium=referral&utm_campaign=algorover-research&utm_content=readme_zh_cn) · [AlgoRover Live](https://github.com/algorover/algorover-hub) · [帮助](https://www.algorover.ai/en/help/?utm_source=github&utm_medium=referral&utm_campaign=algorover-research&utm_content=readme_zh_cn)
 
 [功能](#可以做什么) · [快速开始](#快速开始) · [兼容范围](#环境要求与兼容范围) · [使用流程](#使用流程) · [数据与权限](#账号数据与权限) · [常见问题](#常见问题) · [许可范围](#分发与许可范围)
 
@@ -146,7 +146,7 @@ MCP 地址为 `https://research.algorover.ai/mcp`。研究任务与结果归登�
 
 ### AlgoRover Research 收费吗？
 
-AlgoRover Research 可免费使用：没有付费产品订阅，也没有试用到期。运行个人回测需要 AlgoRover 账号；你使用的 AI 工具或模型服务可能单独收费。免费使用仍受服务限额约束，策略包下载限额与回测用量分开计算。详见[价格与服务限额](https://www.algorover.ai/en/pricing/)。
+AlgoRover Research 可免费使用：没有付费产品订阅，也没有试用到期。运行个人回测需要 AlgoRover 账号；你使用的 AI 工具或模型服务可能单独收费。免费使用仍受服务限额约束，策略包下载限额与回测用量分开计算。详见[价格与服务限额](https://www.algorover.ai/en/pricing/?utm_source=github&utm_medium=referral&utm_campaign=algorover-research&utm_content=readme_zh_cn)。
 
 ### 支持哪些交易所和回测周期？
 
@@ -195,10 +195,10 @@ codex plugin add algorover-research-cloud@algorover-research-github
 
 本仓库提供 Codex 插件、配置、技能和安装包。Research 托管服务和回测引擎运行在 AlgoRover 的服务器上。
 
-已发布的策略包可能具有各自的许可证。使用、修改或再分发前，请检查所选策略包的许可。托管服务使用遵循[服务条款](https://www.algorover.ai/terms/)，数据处理方式见[隐私政策](https://www.algorover.ai/privacy/)。
+已发布的策略包可能具有各自的许可证。使用、修改或再分发前，请检查所选策略包的许可。托管服务使用遵循[服务条款](https://www.algorover.ai/terms/?utm_source=github&utm_medium=referral&utm_campaign=algorover-research&utm_content=readme_zh_cn)，数据处理方式见[隐私政策](https://www.algorover.ai/privacy/?utm_source=github&utm_medium=referral&utm_campaign=algorover-research&utm_content=readme_zh_cn)。
 
 ## 发布方与支持
 
 发布方：Rivendell Holdings Investment Limited。
 
-[帮助与支持](https://www.algorover.ai/en/help/) · [报告问题](https://github.com/algorover/algorover-research/issues) · [隐私政策](https://www.algorover.ai/privacy/) · [服务条款](https://www.algorover.ai/terms/)
+[帮助与支持](https://www.algorover.ai/en/help/?utm_source=github&utm_medium=referral&utm_campaign=algorover-research&utm_content=readme_zh_cn) · [报告问题](https://github.com/algorover/algorover-research/issues) · [隐私政策](https://www.algorover.ai/privacy/?utm_source=github&utm_medium=referral&utm_campaign=algorover-research&utm_content=readme_zh_cn) · [服务条款](https://www.algorover.ai/terms/?utm_source=github&utm_medium=referral&utm_campaign=algorover-research&utm_content=readme_zh_cn)

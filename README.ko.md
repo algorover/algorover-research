@@ -6,9 +6,9 @@
 
 # AlgoRover Research — 암호화폐 백테스트 MCP 서버
 
-[![Latest release](https://img.shields.io/github/v/release/algorover/algorover-research)](https://github.com/algorover/algorover-research/releases/latest)
+[English](README.md) | [简体中文](README.zh-CN.md) | [한국어](README.ko.md)
 
-[English](README.md) · [简体中文](README.zh-CN.md) · [한국어](README.ko.md)
+[![Latest release](https://img.shields.io/github/v/release/algorover/algorover-research)](https://github.com/algorover/algorover-research/releases/latest)
 
 **AlgoRover Research는 Codex에서 공개된 암호화폐 전략을 찾고 과거 데이터로 백테스트를 실행할 수 있는 클라우드 MCP 서비스입니다. 코드를 작성하거나 거래소 API 키를 제공할 필요 없이 전략 프리셋을 선택해 시작할 수 있습니다.**
 
@@ -16,7 +16,7 @@
 
 백테스트는 AlgoRover 클라우드에서 실행됩니다. 플러그인을 사용하기 위해 로컬 Runtime, Python, Docker 또는 AlgoRover 메인 앱을 설치하거나 거래소 계정을 연결할 필요가 없습니다.
 
-[Research 웹사이트](https://research.algorover.ai/) · [AlgoRover 웹사이트](https://www.algorover.ai/) · [AlgoRover Live](https://github.com/algorover/algorover-hub) · [도움말](https://www.algorover.ai/en/help/)
+[Research 웹사이트](https://research.algorover.ai/?utm_source=github&utm_medium=referral&utm_campaign=algorover-research&utm_content=readme_ko) · [웹사이트](https://www.algorover.ai/?utm_source=github&utm_medium=referral&utm_campaign=algorover-research&utm_content=readme_ko) · [AlgoRover Live](https://github.com/algorover/algorover-hub) · [도움말](https://www.algorover.ai/en/help/?utm_source=github&utm_medium=referral&utm_campaign=algorover-research&utm_content=readme_ko)
 
 [주요 기능](#주요-기능) · [빠른 시작](#빠른-시작) · [지원 범위](#사용-환경-및-지원-범위) · [사용 흐름](#사용-흐름) · [데이터와 권한](#계정-데이터-및-권한) · [자주 묻는 질문](#자주-묻는-질문) · [라이선스 범위](#배포-및-라이선스-범위)
 
@@ -144,7 +144,7 @@ EMA 눌림목 전략을 찾고 공개된 버전, 지원 시장과 실행 가능�
 
 ### AlgoRover Research는 무료인가요?
 
-AlgoRover Research는 무료로 사용할 수 있습니다. 유료 구독이나 체험 만료가 없습니다. 개인 백테스트 실행에는 AlgoRover 계정이 필요하며, 사용 중인 AI 도구나 모델 제공자의 요금은 별도입니다. 무료 사용에도 서비스 한도가 적용되며, 전략 패키지 다운로드 한도는 백테스트 사용량과 별도로 계산됩니다. [가격 및 서비스 한도](https://www.algorover.ai/en/pricing/)를 참고하세요.
+AlgoRover Research는 무료로 사용할 수 있습니다. 유료 구독이나 체험 만료가 없습니다. 개인 백테스트 실행에는 AlgoRover 계정이 필요하며, 사용 중인 AI 도구나 모델 제공자의 요금은 별도입니다. 무료 사용에도 서비스 한도가 적용되며, 전략 패키지 다운로드 한도는 백테스트 사용량과 별도로 계산됩니다. [가격 및 서비스 한도](https://www.algorover.ai/en/pricing/?utm_source=github&utm_medium=referral&utm_campaign=algorover-research&utm_content=readme_ko)를 참고하세요.
 
 ### 어떤 거래소와 백테스트 기간을 지원하나요?
 
@@ -193,10 +193,10 @@ codex plugin add algorover-research-cloud@algorover-research-github
 
 이 저장소는 Codex 플러그인, 설정, 스킬과 설치 패키지를 제공합니다. Research 호스팅 서비스와 백테스트 엔진은 AlgoRover 서버에서 실행됩니다.
 
-공개된 전략 패키지에는 각각의 라이선스가 적용될 수 있습니다. 사용, 수정 또는 재배포 전에 선택한 패키지의 라이선스를 확인하세요. 호스팅된 서비스 이용에는 [이용약관](https://www.algorover.ai/terms/)이 적용되며, 데이터 처리 방식은 [개인정보 처리방침](https://www.algorover.ai/privacy/)에 설명되어 있습니다.
+공개된 전략 패키지에는 각각의 라이선스가 적용될 수 있습니다. 사용, 수정 또는 재배포 전에 선택한 패키지의 라이선스를 확인하세요. 호스팅된 서비스 이용에는 [이용약관](https://www.algorover.ai/terms/?utm_source=github&utm_medium=referral&utm_campaign=algorover-research&utm_content=readme_ko)이 적용되며, 데이터 처리 방식은 [개인정보 처리방침](https://www.algorover.ai/privacy/?utm_source=github&utm_medium=referral&utm_campaign=algorover-research&utm_content=readme_ko)에 설명되어 있습니다.
 
 ## 배포사 및 지원
 
 배포사: Rivendell Holdings Investment Limited.
 
-[도움말 및 지원](https://www.algorover.ai/en/help/) · [문제 신고](https://github.com/algorover/algorover-research/issues) · [개인정보 처리방침](https://www.algorover.ai/privacy/) · [이용약관](https://www.algorover.ai/terms/)
+[도움말 및 지원](https://www.algorover.ai/en/help/?utm_source=github&utm_medium=referral&utm_campaign=algorover-research&utm_content=readme_ko) · [문제 신고](https://github.com/algorover/algorover-research/issues) · [개인정보 처리방침](https://www.algorover.ai/privacy/?utm_source=github&utm_medium=referral&utm_campaign=algorover-research&utm_content=readme_ko) · [이용약관](https://www.algorover.ai/terms/?utm_source=github&utm_medium=referral&utm_campaign=algorover-research&utm_content=readme_ko)
