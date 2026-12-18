@@ -39,7 +39,7 @@
 ```bash
 codex plugin marketplace add algorover/algorover-research
 codex plugin add algorover-research-cloud@algorover-research-github
-codex mcp login algorover-research --oauth-client-registration dcr --scopes research:read,research:run
+codex mcp login algorover-research
 ```
 
 最后一条命令会在浏览器打开授权页面。登录 AlgoRover 账号，检查申请的权限并允许访问。

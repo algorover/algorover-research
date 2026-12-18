@@ -37,7 +37,7 @@
 ```bash
 codex plugin marketplace add algorover/algorover-research
 codex plugin add algorover-research-cloud@algorover-research-github
-codex mcp login algorover-research --oauth-client-registration dcr --scopes research:read,research:run
+codex mcp login algorover-research
 ```
 
 마지막 명령어는 브라우저에서 권한 승인 페이지를 엽니다. AlgoRover 계정으로 로그인하고 요청된 권한을 확인한 뒤 접근을 허용하세요.

@@ -8,8 +8,15 @@
           "auth": {
             "type": "mixed",
             "client": {
-              "mode": "dcr"
-            }
+              "mode": "cimd"
+            },
+            "authorizationUrl": "https://research.algorover.ai/authorize",
+            "tokenUrl": "https://research.algorover.ai/token",
+            "resource": "https://research.algorover.ai/mcp",
+            "baseScopes": [
+              "research:read",
+              "research:run"
+            ]
           }
         }
       }
