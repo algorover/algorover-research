@@ -39,7 +39,7 @@ Use a Codex client with plugin support. Run these commands in order:
 ```bash
 codex plugin marketplace add algorover/algorover-research
 codex plugin add algorover-research-cloud@algorover-research-github
-codex mcp login algorover-research --oauth-client-registration dcr --scopes research:read,research:run
+codex mcp login algorover-research
 ```
 
 The last command opens authorization in your browser. Sign in with your AlgoRover account, review the permissions, and allow access.
