@@ -56,7 +56,7 @@ Choose a strategy on the interactive card, inspect its details and available pre
 
 This message opens the strategy catalog. It does not start a backtest. Review the strategy version, preset, market, and historical window, then confirm the preview before a run starts.
 
-![AlgoRover Research strategy catalog with market and timeframe filters](./readme-assets/research-strategy-catalog.png)
+![AlgoRover Research MCP strategy catalog card](./readme-assets/research-strategy-catalog.png)
 
 [Download the latest plugin release](https://github.com/algorover/algorover-research/releases/latest). For a manual download, check the ZIP against the `SHA256SUMS` file attached to the same release.
 

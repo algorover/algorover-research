@@ -54,7 +54,7 @@ AlgoRover Research를 시작하고 싶어요. 전략 목록을 열고 첫 과거
 
 이 메시지는 전략 목록을 열며 백테스트를 시작하지 않습니다. 전략 버전, 프리셋, 시장과 기간을 검토하고 미리보기 설정을 승인한 뒤 작업을 시작하세요.
 
-![AlgoRover Research 전략 목록과 시장 및 주기 필터](./readme-assets/research-strategy-catalog.png)
+![AlgoRover Research MCP 전략 목록 카드](./readme-assets/research-strategy-catalog.png)
 
 [최신 플러그인 다운로드](https://github.com/algorover/algorover-research/releases/latest). 직접 다운로드하는 경우 같은 릴리스에 첨부된 `SHA256SUMS`로 ZIP 파일의 체크섬을 확인하세요.
 

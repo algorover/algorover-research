@@ -56,7 +56,7 @@ codex mcp login algorover-research
 
 这条消息会打开策略目录，不会启动回测。检查策略版本、预设、市场和历史窗口后，确认预览中的配置再启动任务。
 
-![AlgoRover Research 策略目录及市场与周期筛选](./readme-assets/research-strategy-catalog.png)
+![AlgoRover Research MCP 策略目录卡片](./readme-assets/research-strategy-catalog.png)
 
 [下载最新插件版本](https://github.com/algorover/algorover-research/releases/latest)。手动下载时，可用同一发布页所附的 `SHA256SUMS` 核对 ZIP 文件。
 
