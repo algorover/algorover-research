@@ -4,17 +4,17 @@
   <img src="./readme-assets/algorover-logo-black.png" alt="AlgoRover Research" width="320">
 </picture>
 
-# AlgoRover Research — Crypto Backtesting MCP Server
+# AlgoRover Research — Strategy Research MCP Server
 
 [English](README.md) | [简体中文](README.zh-CN.md) | [한국어](README.ko.md)
 
 [![Latest release](https://img.shields.io/github/v/release/algorover/algorover-research)](https://github.com/algorover/algorover-research/releases/latest)
 
-**AlgoRover Research is a hosted MCP service for finding published crypto strategies and running historical backtests in Codex. Choose a strategy preset to get started without writing code or providing exchange API keys.**
+**AlgoRover Research is a hosted MCP service for finding published trading strategies and running historical backtests in Codex. Choose a strategy preset to get started without writing code or providing exchange or broker API keys.**
 
-Search published crypto trading strategies and prepare 90-day or 365-day historical backtests using supported Binance, OKX, or DigiFinex presets. Review the configuration before starting, then inspect metrics, trades, and research reports from completed backtests.
+Search published trading strategies, open an interactive MCP card for a strategy, and prepare a 30-day, 90-day, or 365-day historical backtest from a supported Binance, OKX, or Alpaca preset. Review the preset, market, historical window, and configuration before starting, then inspect metrics, trades, and research reports from completed backtests.
 
-Backtests run in the AlgoRover cloud. You can use the plugin without a local Runtime, Python, Docker, the main AlgoRover application, or an exchange account.
+Backtests run in the AlgoRover cloud. You can use the plugin without a local Runtime, Python, Docker, the main AlgoRover application, or an exchange or broker account.
 
 [Research website](https://research.algorover.ai/app/strategies?utm_source=github&utm_medium=referral&utm_campaign=algorover-research&utm_content=readme_en) · [Website](https://www.algorover.ai/?utm_source=github&utm_medium=referral&utm_campaign=algorover-research&utm_content=readme_en) · [AlgoRover Live](https://github.com/algorover/algorover-hub) · [Help](https://www.algorover.ai/en/help/?utm_source=github&utm_medium=referral&utm_campaign=algorover-research&utm_content=readme_en)
 
@@ -56,14 +56,16 @@ Choose a strategy on the interactive card, inspect its details and available pre
 
 This message opens the strategy catalog. It does not start a backtest. Review the strategy version, preset, market, and historical window, then confirm the preview before a run starts.
 
-![AlgoRover Research strategy catalog with market and timeframe filters](./readme-assets/research-strategy-catalog.png)
+The image below shows the MCP strategy catalog card returned in Codex.
+
+![AlgoRover Research MCP strategy catalog card](./readme-assets/research-strategy-catalog.png)
 
 [Download the latest plugin release](https://github.com/algorover/algorover-research/releases/latest). For a manual download, check the ZIP against the `SHA256SUMS` file attached to the same release.
 
 ## What can you do?
 
 - Discover published trading strategies and inspect their versions, package licenses, and runnable presets.
-- Prepare a backtest with a supported market and preset, using a 90-day or 365-day historical window. Review the configuration before starting.
+- Prepare a backtest with a supported market and preset, using a 30-day, 90-day, or 365-day historical window. Review the configuration before starting.
 - Run historical backtests, check progress, and cancel unfinished tasks.
 - Inspect backtest metrics, trade details, and task history. Download research reports and request published strategy package download links.
 - Request deletion of a selected backtest result or all your Research data. Deletion requires separate authorization.
@@ -77,7 +79,7 @@ Available strategies, markets, presets, and metrics depend on the service. Strat
 | Codex | Describe research questions and review tool responses |
 | Research cloud plugin | Connect supported requests to the hosted MCP service |
 | Hosted Research service | Search strategies, prepare configurations, and run historical backtests |
-| Inline cards and Research website | Browse strategies, inspect task status and results, and download reports |
+| Interactive MCP cards and Research website | Browse strategy cards, inspect configuration and task status, review results, and download reports |
 
 The MCP endpoint is `https://research.algorover.ai/mcp`. Research tasks and results are associated with the signed-in account. Downloaded reports are saved to the location you choose.
 
@@ -88,21 +90,21 @@ The MCP endpoint is `https://research.algorover.ai/mcp`. Research tasks and resu
 | Packaged client | Codex with plugin support |
 | Connection | Internet access to the hosted Research MCP service |
 | Languages | English and Simplified Chinese |
-| Backtest venues | BINANCE, OKX, DIGIFINEX, subject to the selected strategy and runnable preset |
-| Historical windows | Last 90 days or last 365 days |
+| Backtest venues | BINANCE, OKX, ALPACA, subject to the selected strategy and runnable preset |
+| Historical windows | Last 30, 90, or 365 days |
 | Personal backtests and reports | AlgoRover sign-in and Research OAuth authorization |
 
 The strategy catalog may list venues that are not yet available for cloud backtesting. Use the runnable presets and markets returned for the selected strategy — a venue filter in the catalog doesn't mean backtests can run on that venue.
 
-No local Runtime, Python, Docker, exchange account, or exchange API key is required. Other AI clients need their own supported MCP connection and authorization setup; this repository supplies the Codex plugin.
+No local Runtime, Python, Docker, exchange or broker account, or exchange API key is required. Other AI clients need their own supported MCP connection and authorization setup; this repository supplies the Codex plugin.
 
 ## Example workflow
 
 | Step | Action | What to review |
 | --- | --- | --- |
-| Discover | Search the published catalog | Strategy rules, version, and available evidence |
-| Prepare | Choose a runnable preset and historical window | Strategy version, venue, markets, parameters, and start and end dates |
-| Confirm | Review the backtest preview | Exact inputs before creating a task |
+| Discover | Search the published catalog with the MCP card | Strategy rules, version, benchmark evidence, and runnable presets |
+| Prepare | Choose a runnable preset and historical window on the details card | Strategy version, venue, markets, parameters, and start and end dates |
+| Confirm | Review the backtest preview in the card | Exact inputs before creating a task |
 | Run | Start the confirmed historical test | Task ID, status, and any service errors |
 | Review | Inspect metrics, trades, and the report | Reported fees, assumptions, limitations, and data sources |
 
@@ -118,7 +120,11 @@ Find EMA pullback strategies and show their published versions, supported market
 Choose an available ETH preset and prepare a 90-day backtest. Before starting, show me the strategy version, preset, market, parameters, and start and end dates.
 ```
 
-![Strategy details and historical backtest configuration in AlgoRover Research](./readme-assets/research-backtest-configuration.png)
+The image below shows the MCP strategy details card with preset and historical-window controls.
+
+![AlgoRover Research MCP strategy details card and backtest configuration](./readme-assets/research-backtest-configuration.png)
+
+The card also exposes configuration and market data, catalog evidence, package and license sections, and a link to adjust balance, leverage, and fees in My strategies.
 
 ### 3. Run and review
 
@@ -140,7 +146,7 @@ The plugin sends the strategy reference, market, preset, and historical window n
 
 Request deletion of a selected result or explicitly request deletion of all Research data. Authorize the additional deletion permission through your client, or manage your data on the Research website. Deleting your Research data is separate from deleting the AlgoRover account you sign in with.
 
-Complete sign-in and authorization in your browser. Do not share passwords, access tokens, or exchange API keys in the conversation.
+Complete sign-in and authorization in your browser. Do not share passwords, access tokens, or exchange or broker API keys in the conversation.
 
 ## Frequently asked questions
 
@@ -148,9 +154,9 @@ Complete sign-in and authorization in your browser. Do not share passwords, acce
 
 AlgoRover Research is free to use: there is no paid product subscription and no trial expiry. Running personal backtests requires an AlgoRover account, and your AI tool or model provider may charge separately. Free access is subject to service limits; strategy package download limits are separate from backtest usage. See [pricing and service limits](https://www.algorover.ai/en/pricing/?utm_source=github&utm_medium=referral&utm_campaign=algorover-research&utm_content=readme_en).
 
-### Which crypto exchanges and backtest periods are supported?
+### Which trading venues and backtest periods are supported?
 
-Cloud backtests currently support Binance, OKX, and DigiFinex, using the last 90 days or last 365 days of historical data. The exact venue, instrument, timeframe, and preset must be available for the selected strategy — a venue label in the catalog doesn't guarantee cloud backtest support.
+Cloud backtests currently support Binance, OKX, and Alpaca, using the last 30, 90, or 365 days of historical data. The exact venue, instrument, timeframe, and preset must be available for the selected strategy — a venue label in the catalog doesn't guarantee cloud backtest support.
 
 ### Where do backtests run?
 
@@ -160,9 +166,9 @@ Backtests run on the hosted AlgoRover Research service at `https://research.algo
 
 This repository distributes the Codex cloud plugin and its installation package. Other MCP clients need compatible remote MCP transport, Research OAuth authorization, and their own connection setup. MCP protocol support alone doesn't guarantee that sign-in, tools, or interactive cards work in a particular client, so check the official client-specific instructions first.
 
-### Do I need exchange API keys?
+### Do I need exchange or broker API keys?
 
-Research uses public historical market data and does not require exchange API keys. Running backtests requires an AlgoRover account.
+Research uses public historical market data and does not require exchange or broker API keys. Running backtests requires an AlgoRover account.
 
 ### Can Research place trades?
 

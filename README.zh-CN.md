@@ -4,17 +4,17 @@
   <img src="./readme-assets/algorover-logo-black.png" alt="AlgoRover Research" width="320">
 </picture>
 
-# AlgoRover Research — 加密货币量化回测 MCP 服务
+# AlgoRover Research — 策略研究 MCP 服务
 
 [English](README.md) | [简体中文](README.zh-CN.md) | [한국어](README.ko.md)
 
 [![Latest release](https://img.shields.io/github/v/release/algorover/algorover-research)](https://github.com/algorover/algorover-research/releases/latest)
 
-**AlgoRover Research 是用于搜索已发布的加密货币策略和运行历史回测的云端 MCP 服务。在 Codex 中选择策略预设即可开始，无需编写代码或提供交易所 API 密钥。**
+**AlgoRover Research 是用于搜索已发布的交易策略和运行历史回测的云端 MCP 服务。在 Codex 中选择策略预设即可开始，无需编写代码或提供交易所或券商 API 密钥。**
 
-搜索已发布的加密货币交易策略，使用币安（Binance）、OKX 或 DigiFinex 支持的预设，准备最近 90 天或 365 天的历史回测。启动前检查配置，完成后查看指标、交易明细和研究报告。
+搜索已发布的交易策略，在 MCP 交互卡片中查看策略版本、基准证据、可运行预设、市场和历史窗口，并使用币安（Binance）、OKX 或 Alpaca 支持的预设准备最近 30 天、90 天或 365 天的历史回测。启动前检查配置，完成后查看指标、交易明细和研究报告。
 
-回测在 AlgoRover 云端运行。使用插件无需在本机安装 Runtime、Python、Docker 或 AlgoRover 主程序，也无需交易所账户。
+回测在 AlgoRover 云端运行。使用插件无需在本机安装 Runtime、Python、Docker 或 AlgoRover 主程序，也无需交易所或券商账户。
 
 [Research 网页](https://research.algorover.ai/app/strategies?utm_source=github&utm_medium=referral&utm_campaign=algorover-research&utm_content=readme_zh_cn) · [官网](https://www.algorover.ai/?utm_source=github&utm_medium=referral&utm_campaign=algorover-research&utm_content=readme_zh_cn) · [AlgoRover Live](https://github.com/algorover/algorover-hub) · [帮助](https://www.algorover.ai/en/help/?utm_source=github&utm_medium=referral&utm_campaign=algorover-research&utm_content=readme_zh_cn)
 
@@ -56,14 +56,16 @@ codex mcp login algorover-research
 
 这条消息会打开策略目录，不会启动回测。检查策略版本、预设、市场和历史窗口后，确认预览中的配置再启动任务。
 
-![AlgoRover Research 策略目录及市场与周期筛选](./readme-assets/research-strategy-catalog.png)
+下面是 Codex 返回的 MCP 策略目录卡片。
+
+![AlgoRover Research MCP 策略目录卡片](./readme-assets/research-strategy-catalog.png)
 
 [下载最新插件版本](https://github.com/algorover/algorover-research/releases/latest)。手动下载时，可用同一发布页所附的 `SHA256SUMS` 核对 ZIP 文件。
 
 ## 可以做什么？
 
 - 搜索已发布的交易策略，查看版本、策略包许可证和可运行预设。
-- 使用支持的市场和预设，准备最近 90 天或 365 天的历史回测，启动前检查配置。
+- 使用支持的市场和预设，准备最近 30 天、90 天或 365 天的历史回测，启动前检查配置。
 - 运行历史回测、查看进度，并取消尚未完成的任务。
 - 查看回测指标、交易明细和任务历史，下载研究报告，并按需申请已发布策略包的下载链接。
 - 请求删除指定回测结果或全部 Research 数据。删除操作需要单独授权。
@@ -77,7 +79,7 @@ codex mcp login algorover-research
 | Codex | 描述研究问题并查看工具响应 |
 | Research 云端插件 | 将支持的请求发送到托管 MCP 服务 |
 | 托管 Research 服务 | 搜索策略、准备配置并运行历史回测 |
-| 交互卡片与 Research 网站 | 浏览策略、查看任务状态和结果、下载报告 |
+| MCP 交互卡片与 Research 网站 | 浏览策略卡片，查看配置、任务状态和结果，下载报告 |
 
 MCP 地址为 `https://research.algorover.ai/mcp`。研究任务与结果归登录账号所有；下载的报告保存到你选择的位置。
 
@@ -88,21 +90,21 @@ MCP 地址为 `https://research.algorover.ai/mcp`。研究任务与结果归登�
 | 仓库提供的客户端插件 | 支持插件的 Codex |
 | 连接 | 可访问托管 Research MCP 服务的网络 |
 | 界面语言 | 英文、简体中文 |
-| 回测交易所 | BINANCE、OKX、DIGIFINEX，取决于所选策略和可运行预设 |
-| 历史窗口 | 最近 90 天或最近 365 天 |
+| 回测交易场所 | BINANCE、OKX、ALPACA，取决于所选策略和可运行预设 |
+| 历史窗口 | 最近 30 天、90 天或 365 天 |
 | 个人回测与报告 | AlgoRover 登录及 Research OAuth 授权 |
 
-策略目录可能列出云端回测尚未支持的交易所。请使用所选策略返回的可运行预设和市场；目录中出现某个交易所筛选项，不代表该交易所已支持回测。
+策略目录可能列出云端回测尚未支持的交易场所。请使用所选策略返回的可运行预设和市场；目录中出现某个交易场所筛选项，不代表该交易场所已支持回测。
 
-无须本地 Runtime、Python、Docker、交易所账户或交易所 API 密钥。其他 AI 客户端需要各自支持的 MCP 连接和授权配置；本仓库提供 Codex 插件。
+无须本地 Runtime、Python、Docker、交易所或券商账户，也无须交易所 API 密钥。其他 AI 客户端需要各自支持的 MCP 连接和授权配置；本仓库提供 Codex 插件。
 
 ## 使用流程
 
 | 步骤 | 操作 | 检查内容 |
 | --- | --- | --- |
-| 发现 | 搜索已发布的策略目录 | 规则、版本和可用证据 |
-| 准备 | 选择可运行的预设和历史窗口 | 策略版本、交易所、市场、参数和回测起止时间 |
-| 确认 | 检查回测预览 | 创建任务前确认具体输入 |
+| 发现 | 使用 MCP 卡片搜索已发布的策略目录 | 规则、版本、基准证据和可运行预设 |
+| 准备 | 在策略详情卡片中选择可运行的预设和历史窗口 | 策略版本、交易场所、市场、参数和回测起止时间 |
+| 确认 | 在卡片中检查回测预览 | 创建任务前确认具体输入 |
 | 运行 | 启动已确认的历史测试 | 任务编号、状态及服务错误 |
 | 复查 | 查看指标、成交明细和报告 | 报告中的费用、回测假设、结果限制和数据来源 |
 
@@ -118,7 +120,11 @@ MCP 地址为 `https://research.algorover.ai/mcp`。研究任务与结果归登�
 选择一个可用的 ETH 预设，准备最近 90 天的回测。启动前展示策略版本、预设、市场、参数和回测起止时间。
 ```
 
-![AlgoRover Research 策略详情与历史回测配置](./readme-assets/research-backtest-configuration.png)
+下面是包含预设和历史窗口控件的 MCP 策略详情卡片。
+
+![AlgoRover Research MCP 策略详情卡片与回测配置](./readme-assets/research-backtest-configuration.png)
+
+卡片还提供配置与市场数据、目录证据、策略包与许可证折叠区，并提供前往“我的策略”调整余额、杠杆和费用的入口。
 
 ### 3. 运行并复查
 
@@ -140,7 +146,7 @@ MCP 地址为 `https://research.algorover.ai/mcp`。研究任务与结果归登�
 
 可以请求删除指定结果，或明确请求删除全部 Research 数据。请通过客户端授权额外的删除权限，或在 Research 网站管理数据。删除 Research 数据与删除用于登录的 AlgoRover 账号是两个独立操作。
 
-在浏览器中完成登录和授权。请勿在对话中分享密码、访问令牌或交易所 API 密钥。
+在浏览器中完成登录和授权。请勿在对话中分享密码、访问令牌或交易所、券商 API 密钥。
 
 ## 常见问题
 
@@ -148,9 +154,9 @@ MCP 地址为 `https://research.algorover.ai/mcp`。研究任务与结果归登�
 
 AlgoRover Research 可免费使用：没有付费产品订阅，也没有试用到期。运行个人回测需要 AlgoRover 账号；你使用的 AI 工具或模型服务可能单独收费。免费使用仍受服务限额约束，策略包下载限额与回测用量分开计算。详见[价格与服务限额](https://www.algorover.ai/en/pricing/?utm_source=github&utm_medium=referral&utm_campaign=algorover-research&utm_content=readme_zh_cn)。
 
-### 支持哪些交易所和回测周期？
+### 支持哪些交易场所和回测周期？
 
-云端回测目前支持币安（Binance）、OKX 和 DigiFinex，历史窗口为最近 90 天或最近 365 天。具体交易所、标的、周期和预设须对所选策略可用；目录中出现某个交易所标签，不代表该交易所已支持云端回测。
+云端回测目前支持币安（Binance）、OKX 和 Alpaca，历史窗口为最近 30 天、90 天或 365 天。具体交易场所、标的、周期和预设须对所选策略可用；目录中出现某个交易场所标签，不代表该交易场所已支持云端回测。
 
 ### 回测在哪里运行？
 
@@ -160,9 +166,9 @@ AlgoRover Research 可免费使用：没有付费产品订阅，也没有试用�
 
 本仓库分发 Codex 云端插件及安装包。其他 MCP 客户端需要兼容的远程 MCP 连接、Research OAuth 授权和各自的接入配置。支持 MCP 协议不代表登录、工具和交互卡片在该客户端中一定可用，使用前请查看对应客户端的官方说明。
 
-### 需要交易所 API 密钥吗？
+### 需要交易所或券商 API 密钥吗？
 
-Research 使用公开历史行情，无须交易所 API 密钥。运行回测需要 AlgoRover 账号。
+Research 使用公开历史行情，无须交易所或券商 API 密钥。运行回测需要 AlgoRover 账号。
 
 ### Research 可以交易吗？
 
