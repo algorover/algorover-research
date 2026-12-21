@@ -118,7 +118,7 @@ MCP 地址为 `https://research.algorover.ai/mcp`。研究任务与结果归登�
 选择一个可用的 ETH 预设，准备最近 90 天的回测。启动前展示策略版本、预设、市场、参数和回测起止时间。
 ```
 
-![AlgoRover Research 策略详情与历史回测配置](./readme-assets/research-backtest-configuration.png)
+![AlgoRover Research MCP 策略详情卡片与回测配置](./readme-assets/research-backtest-configuration.png)
 
 ### 3. 运行并复查
 

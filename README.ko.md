@@ -116,7 +116,7 @@ EMA 눌림목 전략을 찾고 공개된 버전, 지원 시장과 실행 가능�
 사용 가능한 ETH 프리셋을 선택해 최근 90일 백테스트를 준비해 주세요. 실행 전에 전략 버전, 프리셋, 시장, 매개변수, 시작일과 종료일을 보여주세요.
 ```
 
-![AlgoRover Research 전략 상세 정보와 백테스트 설정](./readme-assets/research-backtest-configuration.png)
+![AlgoRover Research MCP 전략 상세 카드와 백테스트 설정](./readme-assets/research-backtest-configuration.png)
 
 ### 3. 실행하고 검토하기
 

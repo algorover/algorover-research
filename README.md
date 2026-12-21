@@ -118,7 +118,7 @@ Find EMA pullback strategies and show their published versions, supported market
 Choose an available ETH preset and prepare a 90-day backtest. Before starting, show me the strategy version, preset, market, parameters, and start and end dates.
 ```
 
-![Strategy details and historical backtest configuration in AlgoRover Research](./readme-assets/research-backtest-configuration.png)
+![AlgoRover Research MCP strategy details card and backtest configuration](./readme-assets/research-backtest-configuration.png)
 
 ### 3. Run and review
 
