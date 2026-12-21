@@ -12,7 +12,7 @@
 
 **AlgoRover Research is a hosted MCP service for finding published crypto strategies and running historical backtests in Codex. Choose a strategy preset to get started without writing code or providing exchange API keys.**
 
-Search published crypto trading strategies and prepare 90-day or 365-day historical backtests using supported Binance, OKX, or DigiFinex presets. Review the configuration before starting, then inspect metrics, trades, and research reports from completed backtests.
+Search published crypto trading strategies, open an interactive MCP card for a strategy, and prepare a 90-day or 365-day historical backtest from a supported Binance, OKX, or DigiFinex preset. Review the preset, market, historical window, and configuration before starting, then inspect metrics, trades, and research reports from completed backtests.
 
 Backtests run in the AlgoRover cloud. You can use the plugin without a local Runtime, Python, Docker, the main AlgoRover application, or an exchange account.
 
@@ -56,6 +56,8 @@ Choose a strategy on the interactive card, inspect its details and available pre
 
 This message opens the strategy catalog. It does not start a backtest. Review the strategy version, preset, market, and historical window, then confirm the preview before a run starts.
 
+The image below shows the MCP strategy catalog card returned in Codex.
+
 ![AlgoRover Research MCP strategy catalog card](./readme-assets/research-strategy-catalog.png)
 
 [Download the latest plugin release](https://github.com/algorover/algorover-research/releases/latest). For a manual download, check the ZIP against the `SHA256SUMS` file attached to the same release.
@@ -77,7 +79,7 @@ Available strategies, markets, presets, and metrics depend on the service. Strat
 | Codex | Describe research questions and review tool responses |
 | Research cloud plugin | Connect supported requests to the hosted MCP service |
 | Hosted Research service | Search strategies, prepare configurations, and run historical backtests |
-| Inline cards and Research website | Browse strategies, inspect task status and results, and download reports |
+| Interactive MCP cards and Research website | Browse strategy cards, inspect configuration and task status, review results, and download reports |
 
 The MCP endpoint is `https://research.algorover.ai/mcp`. Research tasks and results are associated with the signed-in account. Downloaded reports are saved to the location you choose.
 
@@ -100,9 +102,9 @@ No local Runtime, Python, Docker, exchange account, or exchange API key is requi
 
 | Step | Action | What to review |
 | --- | --- | --- |
-| Discover | Search the published catalog | Strategy rules, version, and available evidence |
-| Prepare | Choose a runnable preset and historical window | Strategy version, venue, markets, parameters, and start and end dates |
-| Confirm | Review the backtest preview | Exact inputs before creating a task |
+| Discover | Search the published catalog with the MCP card | Strategy rules, version, benchmark evidence, and runnable presets |
+| Prepare | Choose a runnable preset and historical window on the details card | Strategy version, venue, markets, parameters, and start and end dates |
+| Confirm | Review the backtest preview in the card | Exact inputs before creating a task |
 | Run | Start the confirmed historical test | Task ID, status, and any service errors |
 | Review | Inspect metrics, trades, and the report | Reported fees, assumptions, limitations, and data sources |
 
@@ -117,6 +119,8 @@ Find EMA pullback strategies and show their published versions, supported market
 ```text
 Choose an available ETH preset and prepare a 90-day backtest. Before starting, show me the strategy version, preset, market, parameters, and start and end dates.
 ```
+
+The image below shows the MCP strategy details card with preset and historical-window controls.
 
 ![AlgoRover Research MCP strategy details card and backtest configuration](./readme-assets/research-backtest-configuration.png)
 

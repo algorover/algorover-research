@@ -12,7 +12,7 @@
 
 **AlgoRover Research 是用于搜索已发布的加密货币策略和运行历史回测的云端 MCP 服务。在 Codex 中选择策略预设即可开始，无需编写代码或提供交易所 API 密钥。**
 
-搜索已发布的加密货币交易策略，使用币安（Binance）、OKX 或 DigiFinex 支持的预设，准备最近 90 天或 365 天的历史回测。启动前检查配置，完成后查看指标、交易明细和研究报告。
+搜索已发布的加密货币交易策略，在 MCP 交互卡片中查看策略版本、基准证据、可运行预设、市场和历史窗口，并使用币安（Binance）、OKX 或 DigiFinex 支持的预设准备最近 90 天或 365 天的历史回测。启动前检查配置，完成后查看指标、交易明细和研究报告。
 
 回测在 AlgoRover 云端运行。使用插件无需在本机安装 Runtime、Python、Docker 或 AlgoRover 主程序，也无需交易所账户。
 
@@ -56,6 +56,8 @@ codex mcp login algorover-research
 
 这条消息会打开策略目录，不会启动回测。检查策略版本、预设、市场和历史窗口后，确认预览中的配置再启动任务。
 
+下面是 Codex 返回的 MCP 策略目录卡片。
+
 ![AlgoRover Research MCP 策略目录卡片](./readme-assets/research-strategy-catalog.png)
 
 [下载最新插件版本](https://github.com/algorover/algorover-research/releases/latest)。手动下载时，可用同一发布页所附的 `SHA256SUMS` 核对 ZIP 文件。
@@ -77,7 +79,7 @@ codex mcp login algorover-research
 | Codex | 描述研究问题并查看工具响应 |
 | Research 云端插件 | 将支持的请求发送到托管 MCP 服务 |
 | 托管 Research 服务 | 搜索策略、准备配置并运行历史回测 |
-| 交互卡片与 Research 网站 | 浏览策略、查看任务状态和结果、下载报告 |
+| MCP 交互卡片与 Research 网站 | 浏览策略卡片，查看配置、任务状态和结果，下载报告 |
 
 MCP 地址为 `https://research.algorover.ai/mcp`。研究任务与结果归登录账号所有；下载的报告保存到你选择的位置。
 
@@ -100,9 +102,9 @@ MCP 地址为 `https://research.algorover.ai/mcp`。研究任务与结果归登�
 
 | 步骤 | 操作 | 检查内容 |
 | --- | --- | --- |
-| 发现 | 搜索已发布的策略目录 | 规则、版本和可用证据 |
-| 准备 | 选择可运行的预设和历史窗口 | 策略版本、交易所、市场、参数和回测起止时间 |
-| 确认 | 检查回测预览 | 创建任务前确认具体输入 |
+| 发现 | 使用 MCP 卡片搜索已发布的策略目录 | 规则、版本、基准证据和可运行预设 |
+| 准备 | 在策略详情卡片中选择可运行的预设和历史窗口 | 策略版本、交易所、市场、参数和回测起止时间 |
+| 确认 | 在卡片中检查回测预览 | 创建任务前确认具体输入 |
 | 运行 | 启动已确认的历史测试 | 任务编号、状态及服务错误 |
 | 复查 | 查看指标、成交明细和报告 | 报告中的费用、回测假设、结果限制和数据来源 |
 
@@ -117,6 +119,8 @@ MCP 地址为 `https://research.algorover.ai/mcp`。研究任务与结果归登�
 ```text
 选择一个可用的 ETH 预设，准备最近 90 天的回测。启动前展示策略版本、预设、市场、参数和回测起止时间。
 ```
+
+下面是包含预设和历史窗口控件的 MCP 策略详情卡片。
 
 ![AlgoRover Research MCP 策略详情卡片与回测配置](./readme-assets/research-backtest-configuration.png)
 
