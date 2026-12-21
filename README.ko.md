@@ -4,17 +4,17 @@
   <img src="./readme-assets/algorover-logo-black.png" alt="AlgoRover Research" width="320">
 </picture>
 
-# AlgoRover Research — 암호화폐 백테스트 MCP 서버
+# AlgoRover Research — 전략 리서치 MCP 서버
 
 [English](README.md) | [简体中文](README.zh-CN.md) | [한국어](README.ko.md)
 
 [![Latest release](https://img.shields.io/github/v/release/algorover/algorover-research)](https://github.com/algorover/algorover-research/releases/latest)
 
-**AlgoRover Research는 Codex에서 공개된 암호화폐 전략을 찾고 과거 데이터로 백테스트를 실행할 수 있는 클라우드 MCP 서비스입니다. 코드를 작성하거나 거래소 API 키를 제공할 필요 없이 전략 프리셋을 선택해 시작할 수 있습니다.**
+**AlgoRover Research는 Codex에서 공개된 트레이딩 전략을 찾고 과거 데이터로 백테스트를 실행할 수 있는 클라우드 MCP 서비스입니다. 코드를 작성하거나 거래소나 브로커 API 키를 제공할 필요 없이 전략 프리셋을 선택해 시작할 수 있습니다.**
 
-공개된 암호화폐 트레이딩 전략을 검색하고 MCP 대화형 카드에서 전략 버전, 벤치마크 근거, 실행 가능한 프리셋, 시장과 기간을 확인한 뒤, Binance, OKX, DigiFinex에서 지원되는 프리셋으로 최근 90일 또는 365일 과거 데이터 백테스트를 준비하세요. 실행 전에 설정을 검토하고, 완료 후 지표, 거래 내역, 리서치 보고서를 확인할 수 있습니다.
+공개된 트레이딩 전략을 검색하고 MCP 대화형 카드에서 전략 버전, 벤치마크 근거, 실행 가능한 프리셋, 시장과 기간을 확인한 뒤, Binance, OKX, Alpaca에서 지원되는 프리셋으로 최근 30일, 90일 또는 365일 과거 데이터 백테스트를 준비하세요. 실행 전에 설정을 검토하고, 완료 후 지표, 거래 내역, 리서치 보고서를 확인할 수 있습니다.
 
-백테스트는 AlgoRover 클라우드에서 실행됩니다. 플러그인을 사용하기 위해 로컬 Runtime, Python, Docker 또는 AlgoRover 메인 앱을 설치하거나 거래소 계정을 연결할 필요가 없습니다.
+백테스트는 AlgoRover 클라우드에서 실행됩니다. 플러그인을 사용하기 위해 로컬 Runtime, Python, Docker 또는 AlgoRover 메인 앱을 설치하거나 거래소나 브로커 계정을 연결할 필요가 없습니다.
 
 [Research 웹사이트](https://research.algorover.ai/app/strategies?utm_source=github&utm_medium=referral&utm_campaign=algorover-research&utm_content=readme_ko) · [웹사이트](https://www.algorover.ai/?utm_source=github&utm_medium=referral&utm_campaign=algorover-research&utm_content=readme_ko) · [AlgoRover Live](https://github.com/algorover/algorover-hub) · [도움말](https://www.algorover.ai/en/help/?utm_source=github&utm_medium=referral&utm_campaign=algorover-research&utm_content=readme_ko)
 
@@ -63,7 +63,7 @@ AlgoRover Research를 시작하고 싶어요. 전략 목록을 열고 첫 과거
 ## 주요 기능
 
 - 공개된 트레이딩 전략을 검색하고 버전, 전략 패키지 라이선스, 실행 가능한 프리셋을 확인합니다.
-- 지원되는 시장과 프리셋으로 최근 90일 또는 365일 백테스트를 준비하고, 실행 전에 설정을 검토합니다.
+- 지원되는 시장과 프리셋으로 최근 30일, 90일 또는 365일 백테스트를 준비하고, 실행 전에 설정을 검토합니다.
 - 백테스트를 실행하고 진행 상태를 확인하며, 아직 끝나지 않은 작업을 취소합니다.
 - 성과 지표, 거래 내역, 작업 이력을 확인하고 리서치 보고서를 다운로드합니다. 필요한 경우 공개된 전략 패키지의 다운로드 링크를 요청할 수 있습니다.
 - 특정 백테스트 결과 또는 전체 Research 데이터 삭제를 요청합니다. 삭제에는 별도 승인이 필요합니다.
@@ -88,20 +88,20 @@ MCP 주소는 `https://research.algorover.ai/mcp`입니다. 리서치 작업과 
 | 저장소에서 제공하는 클라이언트 플러그인 | 플러그인을 지원하는 Codex |
 | 연결 | 호스팅된 Research MCP 서비스에 접근할 수 있는 인터넷 연결 |
 | 인터페이스 언어 | 영어, 중국어 간체 |
-| 백테스트 거래소 | BINANCE, OKX, DIGIFINEX. 선택한 전략과 실행 가능한 프리셋에 따라 달라짐 |
-| 기간 | 최근 90일 또는 최근 365일 |
+| 백테스트 거래소/브로커 | BINANCE, OKX, ALPACA. 선택한 전략과 실행 가능한 프리셋에 따라 달라짐 |
+| 기간 | 최근 30일, 90일 또는 365일 |
 | 개인 백테스트와 보고서 | AlgoRover 로그인 및 Research OAuth 승인 |
 
-전략 목록에는 클라우드 백테스트에서 아직 지원하지 않는 거래소가 표시될 수 있습니다. 선택한 전략이 반환하는 실행 가능한 프리셋과 시장을 확인하세요. 목록에 거래소 필터가 보인다고 해서 해당 거래소에서 백테스트를 실행할 수 있는 것은 아닙니다.
+전략 목록에는 클라우드 백테스트에서 아직 지원하지 않는 거래 장소가 표시될 수 있습니다. 선택한 전략이 반환하는 실행 가능한 프리셋과 시장을 확인하세요. 목록에 거래 장소 필터가 보인다고 해서 해당 거래 장소에서 백테스트를 실행할 수 있는 것은 아닙니다.
 
-로컬 Runtime, Python, Docker, 거래소 계정과 거래소 API 키는 필요하지 않습니다. 다른 AI 클라이언트는 각각 지원되는 MCP 연결과 권한 승인 설정이 필요합니다. 이 저장소는 Codex 플러그인을 제공합니다.
+로컬 Runtime, Python, Docker, 거래소나 브로커 계정과 거래소 API 키는 필요하지 않습니다. 다른 AI 클라이언트는 각각 지원되는 MCP 연결과 권한 승인 설정이 필요합니다. 이 저장소는 Codex 플러그인을 제공합니다.
 
 ## 사용 흐름
 
 | 단계 | 작업 | 확인할 내용 |
 | --- | --- | --- |
 | 탐색 | MCP 카드로 공개된 전략 목록 검색 | 전략 규칙, 버전, 벤치마크 근거와 실행 가능한 프리셋 |
-| 준비 | 전략 상세 카드에서 실행 가능한 프리셋과 기간 선택 | 전략 버전, 거래소, 시장, 매개변수, 백테스트 시작일과 종료일 |
+| 준비 | 전략 상세 카드에서 실행 가능한 프리셋과 기간 선택 | 전략 버전, 거래 장소, 시장, 매개변수, 백테스트 시작일과 종료일 |
 | 승인 | 카드에서 백테스트 미리보기 검토 | 작업 생성 전 정확한 입력값 |
 | 실행 | 승인한 과거 데이터 테스트 시작 | 작업 ID, 상태, 서비스 오류 |
 | 검토 | 지표, 거래 내역, 보고서 확인 | 보고서에 표시된 비용, 가정, 한계와 데이터 출처 |
@@ -121,6 +121,8 @@ EMA 눌림목 전략을 찾고 공개된 버전, 지원 시장과 실행 가능�
 아래 이미지는 프리셋과 기간 선택 기능을 포함한 MCP 전략 상세 카드입니다.
 
 ![AlgoRover Research MCP 전략 상세 카드와 백테스트 설정](./readme-assets/research-backtest-configuration.png)
+
+카드에는 설정과 시장 데이터, 목록 근거, 패키지 및 라이선스 섹션이 있으며, My strategies에서 잔액·레버리지·수수료를 조정하는 링크도 제공됩니다.
 
 ### 3. 실행하고 검토하기
 
@@ -142,7 +144,7 @@ EMA 눌림목 전략을 찾고 공개된 버전, 지원 시장과 실행 가능�
 
 특정 결과 삭제를 요청하거나 전체 Research 데이터 삭제를 명시적으로 요청할 수 있습니다. 클라이언트에서 추가 삭제 권한을 승인하거나 Research 웹사이트에서 데이터를 관리하세요. Research 데이터 삭제와 로그인에 사용하는 AlgoRover 계정 삭제는 별개의 작업입니다.
 
-로그인과 권한 승인은 브라우저에서 완료하세요. 대화에 비밀번호, 접근 토큰 또는 거래소 API 키를 공유하지 마세요.
+로그인과 권한 승인은 브라우저에서 완료하세요. 대화에 비밀번호, 접근 토큰 또는 거래소·브로커 API 키를 공유하지 마세요.
 
 ## 자주 묻는 질문
 
@@ -150,9 +152,9 @@ EMA 눌림목 전략을 찾고 공개된 버전, 지원 시장과 실행 가능�
 
 AlgoRover Research는 무료로 사용할 수 있습니다. 유료 구독이나 체험 만료가 없습니다. 개인 백테스트 실행에는 AlgoRover 계정이 필요하며, 사용 중인 AI 도구나 모델 제공자의 요금은 별도입니다. 무료 사용에도 서비스 한도가 적용되며, 전략 패키지 다운로드 한도는 백테스트 사용량과 별도로 계산됩니다. [가격 및 서비스 한도](https://www.algorover.ai/en/pricing/?utm_source=github&utm_medium=referral&utm_campaign=algorover-research&utm_content=readme_ko)를 참고하세요.
 
-### 어떤 거래소와 백테스트 기간을 지원하나요?
+### 어떤 거래소와 브로커, 백테스트 기간을 지원하나요?
 
-클라우드 백테스트는 현재 Binance, OKX, DigiFinex를 지원하며, 최근 90일 또는 최근 365일 데이터를 사용합니다. 거래소, 종목, 주기, 프리셋은 선택한 전략에서 사용 가능해야 합니다. 목록에 거래소 라벨이 보인다고 해서 해당 거래소의 클라우드 백테스트가 보장되는 것은 아닙니다.
+클라우드 백테스트는 현재 Binance, OKX, Alpaca를 지원하며, 최근 30일, 90일 또는 365일 데이터를 사용합니다. 거래 장소, 종목, 주기, 프리셋은 선택한 전략에서 사용 가능해야 합니다. 목록에 거래 장소 라벨이 보인다고 해서 해당 거래 장소의 클라우드 백테스트가 보장되는 것은 아닙니다.
 
 ### 백테스트는 어디서 실행되나요?
 
@@ -162,9 +164,9 @@ AlgoRover Research는 무료로 사용할 수 있습니다. 유료 구독이나 
 
 이 저장소는 Codex 클라우드 플러그인과 설치 패키지를 배포합니다. 다른 MCP 클라이언트는 호환되는 원격 MCP 연결, Research OAuth 승인, 각자의 연결 설정이 필요합니다. MCP 프로토콜을 지원한다고 해서 로그인, 도구, 대화형 카드가 반드시 작동하는 것은 아니므로, 사용 전에 해당 클라이언트의 공식 안내를 확인하세요.
 
-### 거래소 API 키가 필요한가요?
+### 거래소나 브로커 API 키가 필요한가요?
 
-Research는 공개된 과거 시장 데이터를 사용하므로 거래소 API 키가 필요하지 않습니다. 백테스트 실행에는 AlgoRover 계정이 필요합니다.
+Research는 공개된 과거 시장 데이터를 사용하므로 거래소나 브로커 API 키가 필요하지 않습니다. 백테스트 실행에는 AlgoRover 계정이 필요합니다.
 
 ### Research로 거래할 수 있나요?
 
